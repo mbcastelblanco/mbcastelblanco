@@ -6,16 +6,22 @@
 
 <!-- ===================== SECCIÓN 0 · CABECERA ===================== -->
 <div align="center">
+  <a href="https://github.com/mbcastelblanco" target="_blank" rel="noopener noreferrer"><img src="https://komarev.com/ghpvc/?username=mbcastelblanco&label=Visitas%20al%20perfil&color=0A66C2&style=flat" alt="Visitas al perfil" /></a>
+  <a href="#-qué-busco"><img src="https://img.shields.io/badge/ESTADO-BUSCANDO%20EMPLEO-22C55E?style=flat&labelColor=555555" alt="Buscando empleo" /></a>
+  <a href="#-ahora-mismo-estoy-profundizando-en"><img src="https://img.shields.io/badge/MENTALIDAD-SIEMPRE%20APRENDIENDO-7C3AED?style=flat&labelColor=555555" alt="Siempre aprendiendo" /></a>
+</div>
 
-# Hola, soy Marisin Castelblanco 👋
+<a href="https://github.com/mbcastelblanco" target="_blank" rel="noopener noreferrer"><img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:06B6D4,50:7C3AED,100:0A66C2&text=Marisin%20Castelblanco&fontColor=ffffff&fontSize=46&fontAlignY=35&desc=AI%20Quality%20Assurance%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Marisin Castelblanco · AI Quality Assurance Engineer" /></a>
 
-### AI Quality Assurance Engineer · QA de software y evaluación de LLMs
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=7C3AED&center=true&vCenter=true&width=620&lines=Evaluaci%C3%B3n+de+LLMs+y+RAG;Testing+con+pytest+y+checklists+de+QA;Agentes+de+IA+con+guardrails;18+a%C3%B1os+publicando+webs+y+tiendas+online" alt="Typing SVG" />
+**AI Quality Assurance Engineer · Software Testing · AI Engineering & Evaluation**
 
-<a href="https://www.linkedin.com/in/marisin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Madrid-Remoto%20%2F%20H%C3%ADbrido-555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Madrid · Remoto / Híbrido" />
-<img src="https://img.shields.io/badge/4Geeks-AI%20Engineering%202026-1E40AF?style=for-the-badge" alt="4Geeks AI Engineering 2026" />
+<a href="#-sobre-mí"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=7C3AED&center=true&vCenter=true&width=640&lines=Evaluaci%C3%B3n+de+LLMs+y+RAG;Testing+con+pytest+y+checklists+de+QA;Agentes+de+IA+con+guardrails;18+a%C3%B1os+publicando+webs+y+tiendas+online" alt="Texto animado" /></a>
+
+<a href="https://www.linkedin.com/in/marisin/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LINKEDIN-CONECTAR-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="#-qué-busco"><img src="https://img.shields.io/badge/MADRID-REMOTO%20%2F%20H%C3%8DBRIDO-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Madrid · Remoto / Híbrido" /></a>
+<a href="https://4geeksacademy.com/es/programas-de-carrera/ingenieria-ia" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/4GEEKS-AI%20ENGINEERING%202026-1E40AF?style=for-the-badge" alt="4Geeks AI Engineering 2026" /></a>
 
 </div>
 
@@ -71,14 +77,14 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 - **Seguridad de IA.** Informe NIST CSF 2.0, inventario de IA, límites de llamadas al LLM y una guarda antes de cada llamada a herramientas.
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
-<img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<a href="https://www.python.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /></a>
+<a href="https://langchain-ai.github.io/langgraph/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /></a>
+<a href="https://qdrant.tech/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" /></a>
+<a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/MCP-000000?style=flat-square" /></a>
+<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /></a>
+<a href="https://nextjs.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /></a>
+<a href="https://docs.pytest.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" /></a>
+<a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /></a>
 </p>
 
 ---
@@ -100,27 +106,27 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 
 **IA y evaluación**
 
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" /> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" /> <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" /> <img src="https://img.shields.io/badge/Prompt%20Engineering-6B7280?style=for-the-badge" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<a href="https://langchain-ai.github.io/langgraph/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /></a> <a href="#-proyecto-destacado-trackflow"><img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" /></a> <a href="https://qdrant.tech/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" /></a> <a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" /></a> <a href="#-proyecto-destacado-trackflow"><img src="https://img.shields.io/badge/Prompt%20Engineering-6B7280?style=for-the-badge" /></a> <a href="https://scikit-learn.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" /></a>
 
 **QA y testing**
 
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /> <img src="https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white" /> <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+<a href="https://docs.pytest.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" /></a> <a href="https://github.com/features/actions" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /></a> <a href="https://developer.chrome.com/docs/lighthouse" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white" /></a> <a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" /></a>
 
 **Backend y datos**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white" /> <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
+<a href="https://www.python.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a> <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" /></a> <a href="https://www.postgresql.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /></a> <a href="https://supabase.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" /></a> <a href="https://redis.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" /></a> <a href="https://pandas.pydata.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /></a> <a href="https://www.prefect.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white" /></a> <a href="https://docs.celeryq.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" /></a>
 
 **Frontend**
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /></a> <a href="https://nextjs.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /></a> <a href="https://react.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /></a> <a href="https://tailwindcss.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /></a>
 
 **Herramientas**
 
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></a> <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /></a> <a href="https://github.com/mbcastelblanco" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 **Web y analítica**
 
-<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" /> <img src="https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white" /> <img src="https://img.shields.io/badge/Search%20Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white" /> <img src="https://img.shields.io/badge/SEO%20t%C3%A9cnico-4B5563?style=for-the-badge" />
+<a href="https://wordpress.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" /></a> <a href="https://www.prestashop.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white" /></a> <a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Search%20Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white" /></a> <a href="#-cómo-entiendo-la-calidad"><img src="https://img.shields.io/badge/SEO%20t%C3%A9cnico-4B5563?style=for-the-badge" /></a>
 
 ---
 
@@ -151,6 +157,8 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 ## 🎓 Formación
 
 - **2026** · AI Engineering, **4Geeks Academy** (21 módulos certificados)
+- **2024** · Máster en Diseño Web & IA (WordPress, Figma y Elementor), **Formadores IT**
+- **2014 – 2016** · Postgrado en Marketing Digital y Comercio Electrónico, **EAE Business School**
 - **1998** · Ingeniería Técnica en Informática, **Universidad Tecnológica de Panamá** (homologado en España, 2007)
 
 ---
@@ -176,7 +184,7 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 <!-- ===================== SECCIÓN 11 · CONTACTO ===================== -->
 ## 📫 Contacto
 
-<a href="https://www.linkedin.com/in/marisin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/marisin/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LINKEDIN-CONECTAR-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <!-- Si quieres mostrar tu email, descomenta la línea siguiente:
 <a href="mailto:TU_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 -->
@@ -189,3 +197,5 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 **Gracias por pasar por mi perfil.** Si algún repositorio te resulta útil, una ⭐ siempre se agradece.
 
 </div>
+
+<a href="https://github.com/mbcastelblanco" target="_blank" rel="noopener noreferrer"><img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:06B6D4,50:7C3AED,100:0A66C2&section=footer" width="100%" alt="" /></a>
