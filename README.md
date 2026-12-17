@@ -161,19 +161,6 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 ---
 
 <!-- ===================== SECCIÓN 7 · EXPERIENCIA ===================== -->
-## 💼 Experiencia
-
-**Diseñadora Web Senior** · Extra Software (Grupo BSG) · Madrid · *2007 – 2026*
-- **Liderazgo técnico y QA web:** creación, configuración y mantenimiento de más de **50 webs corporativas y tiendas online** (WordPress, PrestaShop) y gestión de servidores/VPS, con **checklists de verificación** previos a cada lanzamiento.
-- **Incidencias y migraciones:** gestión de tickets de clientes (reproducir, corregir y verificar) y migraciones entre servidores comprobando el funcionamiento completo tras cada cambio.
-- **SEO técnico y analítica:** auditorías de rendimiento, optimización orgánica y analítica con Sistrix, Semrush, Google Search Console y Google Analytics.
-- **Visión de negocio:** piezas digitales, campañas y planes de marketing orientados a la conversión.
-
-**Técnica / Analista de datos** · OPS/OMS, Organización Panamericana de la Salud · Panamá · *2002 – 2004*
-- Operación de bases de datos en la plataforma propia de la organización, filtros e informes, y apoyo logístico a cursos y eventos.
-
----
-
 <!-- ===================== SECCIÓN 8 · FORMACIÓN ===================== -->
 ## 🎓 Formación
 
