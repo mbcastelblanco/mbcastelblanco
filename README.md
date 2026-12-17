@@ -11,15 +11,16 @@
   <a href="#-ahora-mismo-estoy-profundizando-en"><img src="https://img.shields.io/badge/MENTALIDAD-SIEMPRE%20APRENDIENDO-7C3AED?style=flat&labelColor=555555" alt="Siempre aprendiendo" /></a>
 </div>
 
-<a href="https://github.com/mbcastelblanco" target="_blank" rel="noopener noreferrer"><img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:06B6D4,50:7C3AED,100:0A66C2&text=Marisin%20Castelblanco&fontColor=ffffff&fontSize=46&fontAlignY=35&desc=AI%20Quality%20Assurance%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Marisin Castelblanco · AI Quality Assurance Engineer" /></a>
+<a href="https://github.com/mbcastelblanco" target="_blank" rel="noopener noreferrer"><img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:06B6D4,50:7C3AED,100:0A66C2&text=Marisin%20Castelblanco&fontColor=ffffff&fontSize=46&fontAlignY=35&desc=AI%20Engineer%20%C2%B7%20Software%20Developer%20AI&descAlignY=58&descSize=20" width="100%" alt="Marisin Castelblanco · AI Engineer · Software Developer AI" /></a>
 
 <div align="center">
 
-**AI Quality Assurance Engineer · Software Testing · AI Engineering & Evaluation**
+**AI Engineer · Software Developer AI · Python · LangGraph · RAG (Qdrant) · MCP · QA**
 
-<a href="#-sobre-mí"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=7C3AED&center=true&vCenter=true&width=640&lines=Evaluaci%C3%B3n+de+LLMs+y+RAG;Testing+con+pytest+y+checklists+de+QA;Agentes+de+IA+con+guardrails;18+a%C3%B1os+publicando+webs+y+tiendas+online" alt="Texto animado" /></a>
+<a href="#-sobre-mí"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=7C3AED&center=true&vCenter=true&width=640&lines=Agentes+de+IA+con+LangGraph;RAG+con+Qdrant+%2B+herramientas+MCP;Guardrails+y+evaluaci%C3%B3n+de+alucinaciones;Pruebas+automatizadas+con+pytest;18+a%C3%B1os+de+web+y+e-commerce" alt="Texto animado" /></a>
 
 <a href="https://www.linkedin.com/in/marisin/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LINKEDIN-CONECTAR-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.marisin.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/WEB-MARISIN.COM-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web personal" /></a>
 <a href="#-qué-busco"><img src="https://img.shields.io/badge/MADRID-REMOTO%20%2F%20H%C3%8DBRIDO-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Madrid · Remoto / Híbrido" /></a>
 <a href="https://4geeksacademy.com/es/programas-de-carrera/ingenieria-ia" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/4GEEKS-AI%20ENGINEERING%202026-1E40AF?style=for-the-badge" alt="4Geeks AI Engineering 2026" /></a>
 
@@ -30,18 +31,18 @@
 <!-- ===================== SECCIÓN 1 · SOBRE MÍ ===================== -->
 ## 🙋‍♀️ Sobre mí
 
-Soy **Ingeniera Técnica en Informática** (título homologado en España) con **18 años de experiencia** publicando y manteniendo webs corporativas y tiendas online. Durante todo ese tiempo apliqué un proceso propio de verificación con checklist antes de cada lanzamiento: navegadores, dispositivos, rendimiento, SEO y contenido.
+**AI Engineer** especializada en el diseño y desarrollo de **agentes de IA con LangGraph**, **RAG (Qdrant)**, **MCP**, guardrails, evaluación de alucinaciones y pruebas automatizadas en Python.
 
-En 2026 he completado el programa de **AI Engineering de 4Geeks Academy**, donde he construido agentes de IA con RAG, guardrails y evaluación de alucinaciones, siempre acompañados de pruebas automatizadas.
+Tras completar el programa de **AI Engineering de 4Geeks Academy (2026)**, combino el desarrollo de soluciones de IA generativa con una base sólida como **Ingeniera Técnica en Informática** (título homologado en España) y **18 años** publicando y manteniendo plataformas web y e‑commerce bajo procesos estrictos de verificación y QA.
 
-Mi objetivo: **llevar el rigor de QA a productos basados en IA**, comprobando que un modelo responde bien, sabe decir "no lo sé" y no se deja manipular.
+Perfil analítico, orientado al pensamiento crítico, la resolución de problemas y la fiabilidad en producción. Mi objetivo: **construir productos de IA que respondan con precisión, reconozcan cuándo no saben y resistan la manipulación.**
 
 ---
 
 <!-- ===================== SECCIÓN 2 · QUÉ BUSCO ===================== -->
 ## 🎯 Qué busco
 
-Puestos de **AI QA Engineer**, **evaluación de modelos de IA (LLM rater / evaluator)** o **QA de software y web**, en remoto o híbrido desde Madrid, en equipos donde pueda aportar método de testing y seguir aprendiendo de ingenieros con más experiencia.
+Puestos de **AI Engineer junior**, **Software Developer AI** o **AI QA / evaluación de LLMs**, en remoto o híbrido desde Madrid, en equipos donde pueda construir agentes y sistemas RAG fiables, aportar mi experiencia en calidad y seguir aprendiendo de ingenieros con más experiencia.
 
 ---
 
@@ -69,11 +70,14 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 </tr>
 </table>
 
-**Lo que más me representa como QA de IA:**
+**Lo que construí y cómo lo validé:**
 
+- **Agente de atención al cliente con LangGraph.** Grafo con estado explícito, checkpointing y trazas por ejecución, que decide entre la base de conocimiento (RAG), herramientas en vivo (tickets e inventario) o ambas.
 - **Evaluación anti‑alucinación.** Medí la recuperación con 16 preguntas reales y 4 fuera de alcance y calibré un umbral de similitud (0,46): todas las válidas recuperan su fragmento correcto y ninguna fuera de alcance, así el agente reconoce cuándo no sabe.
 - **Guardrails.** Filtros de entrada y salida frente a prompt injection, jailbreak, temas fuera de alcance y datos sensibles, con tests reproducibles de inyección.
-- **Agente con herramientas reales.** Grafo LangGraph que combina RAG con datos en vivo de tickets e inventario a través de un servidor MCP protegido con OAuth.
+- **Servidor MCP con OAuth.** 7 herramientas de incidencias e inventario expuestas por MCP, con mínimo privilegio y auditoría de cada llamada; el agente las consume como cliente MCP.
+- **Workflow agéntico de RFP.** Recepción de PDFs, borradores por departamento con evaluadores y aprobación humana (*human‑in‑the‑loop*) con arbitraje de conflictos.
+- **Tiempo real.** Chat con streaming de tokens por WebSocket (con cancelación y rehidratación) y notificaciones SSE.
 - **Seguridad de IA.** Informe NIST CSF 2.0, inventario de IA, límites de llamadas al LLM y una guarda antes de cada llamada a herramientas.
 
 <p>
@@ -90,7 +94,7 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 ---
 
 <!-- ===================== SECCIÓN 4 · CÓMO ENTIENDO LA CALIDAD ===================== -->
-## 🔍 Cómo entiendo la calidad
+## 🔍 Mi diferencial: calidad de producción aplicada a la IA
 
 | Antes (web y e‑commerce) | Ahora (productos con IA) |
 |---|---|
@@ -106,7 +110,7 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 
 **IA y evaluación**
 
-<a href="https://langchain-ai.github.io/langgraph/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /></a> <a href="#-proyecto-destacado-trackflow"><img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" /></a> <a href="https://qdrant.tech/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" /></a> <a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" /></a> <a href="#-proyecto-destacado-trackflow"><img src="https://img.shields.io/badge/Prompt%20Engineering-6B7280?style=for-the-badge" /></a> <a href="https://scikit-learn.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" /></a>
+<a href="https://langchain-ai.github.io/langgraph/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /></a> <a href="#-proyecto-destacado-trackflow"><img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" /></a> <a href="https://qdrant.tech/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" /></a> <a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" /></a> <a href="#-proyecto-destacado-trackflow"><img src="https://img.shields.io/badge/Prompt%20Engineering-6B7280?style=for-the-badge" /></a> <a href="https://scikit-learn.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" /></a> <a href="https://huggingface.co/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
 
 **QA y testing**
 
@@ -126,7 +130,22 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 
 **Web y analítica**
 
-<a href="https://wordpress.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" /></a> <a href="https://www.prestashop.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white" /></a> <a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Search%20Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white" /></a> <a href="#-cómo-entiendo-la-calidad"><img src="https://img.shields.io/badge/SEO%20t%C3%A9cnico-4B5563?style=for-the-badge" /></a>
+<a href="https://wordpress.org/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" /></a> <a href="https://www.prestashop.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white" /></a> <a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Search%20Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white" /></a> <a href="#-mi-diferencial-calidad-de-producción-aplicada-a-la-ia"><img src="https://img.shields.io/badge/SEO%20t%C3%A9cnico-4B5563?style=for-the-badge" /></a>
+
+---
+
+<!-- ===================== SECCIÓN 5B · TÉCNICAS QUE DOMINO ===================== -->
+## 🧠 Técnicas que he aplicado
+
+| Área | Técnicas |
+|---|---|
+| **Agentes** | Grafos con estado explícito (LangGraph), enrutado condicional, checkpointing, *human‑in‑the‑loop* con `interrupt()`, *fan‑out* de workers con `Send`, memoria episódica curada |
+| **RAG** | Chunking semántico, embeddings, búsqueda vectorial en Qdrant, umbral de similitud calibrado, respuesta honesta "sin contexto" |
+| **Herramientas** | *Tool calling* a través de MCP (Streamable HTTP), OAuth con `client_credentials`, mínimo privilegio y auditoría |
+| **Fiabilidad y seguridad** | Guardrails de entrada y salida, defensa frente a prompt injection y jailbreak, OWASP Top 10, NIST CSF 2.0, *rate limiting* de llamadas al LLM |
+| **Evaluación** | Recall@k, fidelidad de respuestas, evaluadores deterministas, tests de regresión en CI, validación cruzada y curva de aprendizaje |
+| **ML y NLP** | Regresión con Random Forest, análisis de sentimiento con modelos preentrenados de Hugging Face, análisis de errores (falsos negativos) |
+| **Datos y backend** | APIs REST con FastAPI y Pydantic, pipelines con Prefect, colas asíncronas con Celery y *dead‑letter queue*, telemetría, SSE y WebSocket |
 
 ---
 
@@ -135,6 +154,7 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
+| [sentiment-analysis-welovereviews](https://github.com/mbcastelblanco/sentiment-analysis-welovereviews) | Análisis de sentimiento de 500 reseñas con un modelo preentrenado: confirma que el texto respalda la media de 4,5★ y detecta que el 14 % de las reseñas de 4–5★ se queja del servicio. Incluye un análisis de los falsos negativos del modelo verificado con un experimento | Python, Hugging Face, Pandas, Jupyter |
 | [triage-queue](https://github.com/mbcastelblanco/triage-queue) | Cola de prioridad para el triaje de urgencias de un hospital: nivel de triaje y, dentro de cada nivel, orden de llegada | Python, `heapq`, CLI |
 | [branch-queue](https://github.com/mbcastelblanco/branch-queue) | Gestor de turnos por servicio para una sucursal bancaria, con una cola FIFO por servicio y llamada al siguiente en O(1) | Python, `deque`, CLI |
 
@@ -143,32 +163,39 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 <!-- ===================== SECCIÓN 7 · EXPERIENCIA ===================== -->
 ## 💼 Experiencia
 
-**Diseñadora Web Senior** · Extra Software (Grupo BSG) · Madrid · *2008 – 2026*
-- Publiqué y mantuve más de **50 webs corporativas y tiendas online** (WordPress, PrestaShop).
-- Diseñé y apliqué un **proceso de test con checklist** previo a cada publicación.
-- Gestioné incidencias de clientes por **tickets**: reproducción, corrección y verificación.
-- Ejecuté **migraciones entre servidores** comprobando el funcionamiento completo tras cada cambio.
+**Diseñadora Web Senior** · Extra Software (Grupo BSG) · Madrid · *2007 – 2026*
+- **Liderazgo técnico y QA web:** creación, configuración y mantenimiento de más de **50 webs corporativas y tiendas online** (WordPress, PrestaShop) y gestión de servidores/VPS, con **checklists de verificación** previos a cada lanzamiento.
+- **Incidencias y migraciones:** gestión de tickets de clientes (reproducir, corregir y verificar) y migraciones entre servidores comprobando el funcionamiento completo tras cada cambio.
+- **SEO técnico y analítica:** auditorías de rendimiento, optimización orgánica y analítica con Sistrix, Semrush, Google Search Console y Google Analytics.
+- **Visión de negocio:** piezas digitales, campañas y planes de marketing orientados a la conversión.
 
 **Técnica / Analista de datos** · OPS/OMS, Organización Panamericana de la Salud · Panamá · *2002 – 2004*
+- Operación de bases de datos en la plataforma propia de la organización, filtros e informes, y apoyo logístico a cursos y eventos.
 
 ---
 
 <!-- ===================== SECCIÓN 8 · FORMACIÓN ===================== -->
 ## 🎓 Formación
 
-- **2026** · AI Engineering, **4Geeks Academy** (21 módulos certificados)
+- **2026** · AI Engineer, **4Geeks Academy** · Madrid (21 módulos certificados)
 - **2024** · Máster en Diseño Web & IA (WordPress, Figma y Elementor), **Formadores IT**
-- **2014 – 2016** · Postgrado en Marketing Digital y Comercio Electrónico, **EAE Business School**
-- **1998** · Ingeniería Técnica en Informática, **Universidad Tecnológica de Panamá** (homologado en España, 2007)
+- **2014 – 2016** · Postgrado en Marketing Digital y Comercio Electrónico, **EAE Business School** · Madrid
+- **2011 – 2012** · Curso Superior de Community Manager y Comercio Electrónico, **Universidad Rey Juan Carlos** · Madrid
+- **1995 – 1998** · Ingeniería Técnica en Informática de Gestión, **Universidad Tecnológica de Panamá** (homologado en España, 2007)
 
 ---
 
 <!-- ===================== SECCIÓN 9 · APRENDIENDO AHORA ===================== -->
-<!-- PENDIENTE DE CONFIRMAR: dime qué estás estudiando ahora y lo ajusto -->
 ## 🌱 Ahora mismo estoy profundizando en
 
-- Evaluación sistemática de LLMs (conjuntos de prueba, métricas de fidelidad)
-- Testing de agentes de IA y seguridad frente a prompt injection
+**Cursos en marcha**
+- 🎓 **CS50 · Harvard University** (Python)
+- 🌐 **Cisco Networking Academy**
+- 🔄 **Metodología SCRUM** · Edutin Academy
+
+**Y además**
+- Agentes de IA más pequeños y completos, de principio a fin, para ampliar este portfolio
+- Evaluación sistemática de LLMs y testing de agentes
 - Inglés técnico
 
 ---
@@ -185,6 +212,7 @@ Monorepo del programa de AI Engineering sobre una **empresa de logística simula
 ## 📫 Contacto
 
 <a href="https://www.linkedin.com/in/marisin/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LINKEDIN-CONECTAR-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.marisin.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/WEB-MARISIN.COM-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web personal" /></a>
 <!-- Si quieres mostrar tu email, descomenta la línea siguiente:
 <a href="mailto:TU_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 -->
