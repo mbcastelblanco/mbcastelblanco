@@ -33,7 +33,7 @@
 
 **AI Engineer** especializada en el diseño y desarrollo de **agentes de IA con LangGraph**, **RAG (Qdrant)**, **MCP**, guardrails, evaluación de alucinaciones y pruebas automatizadas en Python.
 
-Tras completar el programa de **AI Engineering de 4Geeks Academy (2026)**, combino el desarrollo de soluciones de IA generativa con una base sólida como **Ingeniera Técnica en Informática** (título homologado en España) y **18 años** publicando y manteniendo plataformas web y e‑commerce bajo procesos estrictos de verificación y QA.
+Tras completar el programa de AI Engineer, combino el desarrollo de soluciones de IA generativa con una base sólida como **Ingeniera Técnica en Informática** (título homologado en España) y **18 años** publicando y manteniendo plataformas web y e‑commerce bajo procesos estrictos de verificación y QA.
 
 Perfil analítico, orientado al pensamiento crítico, la resolución de problemas y la fiabilidad en producción. Mi objetivo: **construir productos de IA que respondan con precisión, reconozcan cuándo no saben y resistan la manipulación.**
 
@@ -42,7 +42,7 @@ Perfil analítico, orientado al pensamiento crítico, la resolución de problema
 <!-- ===================== SECCIÓN 2 · QUÉ BUSCO ===================== -->
 ## 🎯 Qué busco
 
-Puestos de **AI Engineer junior**, **Software Developer AI** o **AI QA / evaluación de LLMs**, en remoto o híbrido desde Madrid, en equipos donde pueda construir agentes y sistemas RAG fiables, aportar mi experiencia en calidad y seguir aprendiendo de ingenieros con más experiencia.
+Puestos de **AI Engineer**, **Software Developer AI** o **AI QA / evaluación de LLMs**, en remoto o híbrido desde Madrid, en equipos donde pueda construir agentes y sistemas RAG fiables, aportar mi experiencia en calidad y seguir aprendiendo de ingenieros con más experiencia.
 
 ---
 
